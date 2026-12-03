@@ -8,6 +8,10 @@ Site vitrine statique (HTML, CSS, JavaScript) prêt pour **GitHub Pages**.
 |---|---|
 | `index.html` | Accueil |
 | `hypnose.html` | Hypnose |
+| `arreter-de-fumer-hypnose.html` | Arrêter de fumer par l'hypnose |
+| `stress-anxiete.html` | Stress et anxiété |
+| `hypnose-sommeil.html` | Hypnose et sommeil |
+| `english.html` | Sessions in English |
 | `coaching.html` | Coaching de vie et business coaching |
 | `soins-energetiques.html` | Soins énergétiques et quantiques |
 | `formations.html` | Formations |
@@ -47,3 +51,11 @@ Le navigateur s'ouvre sur http://localhost:8000.
 1. Dans **Settings › Pages › Custom domain**, saisissez `www.coaching-hypnose-formation.com` (GitHub crée le fichier `CNAME`).
 2. Chez le registraire du domaine, créez un enregistrement **CNAME** `www` → `VOTRE-COMPTE.github.io`.
 3. Cochez **Enforce HTTPS** une fois le certificat prêt.
+
+## Référencement : à faire après la mise en ligne
+
+1. Brancher le domaine coaching-hypnose-formation.com sur le site.
+2. Déclarer le site dans Google Search Console et y envoyer `sitemap.xml`.
+3. Créer la fiche Google Business Profile (catégorie Hypnothérapeute, lien vers le site).
+4. Demander des avis Google aux patients après les séances.
+5. Mettre le lien du site sur Médoucine et les annuaires (mêmes nom, adresse et téléphone partout).
