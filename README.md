@@ -47,8 +47,3 @@ Le navigateur s'ouvre sur http://localhost:8000.
 1. Dans **Settings › Pages › Custom domain**, saisissez `www.coaching-hypnose-formation.com` (GitHub crée le fichier `CNAME`).
 2. Chez le registraire du domaine, créez un enregistrement **CNAME** `www` → `VOTRE-COMPTE.github.io`.
 3. Cochez **Enforce HTTPS** une fois le certificat prêt.
-
-## À compléter avant la mise en ligne
-
-- `mentions-legales.html` : contact de l'éditrice, SIRET, hébergeur (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis).
-- `contact.html` (FAQ) : moyens de paiement et délai d'annulation.
