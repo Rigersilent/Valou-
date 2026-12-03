@@ -11,7 +11,7 @@ a{color:#383E6E}a:hover{color:#9A5212}
 h1{animation:vgbUp .9s ease-out both}
 @media (max-width:700px){.stars{opacity:.22!important}}
 details summary{min-height:44px;align-items:center}
-@media (max-width:700px){.vgb-top-mail{display:none!important}.vgb-links{flex-wrap:nowrap!important;overflow-x:auto;width:100%;scrollbar-width:none}.vgb-links::-webkit-scrollbar{display:none}.vgb-links a{white-space:nowrap;flex:0 0 auto}.vgb-cta{display:none!important}header a,footer a,nav a,p a,address a,a[href^="mailto"],a[href^="tel"]{min-height:44px;display:inline-flex;align-items:center}.vgb-mbar{display:flex!important}body{padding-bottom:76px}}
+@media (max-width:700px){.vgb-top-mail{display:none!important}.vgb-links{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;width:100%;scrollbar-width:none}.vgb-links::-webkit-scrollbar{display:none}.vgb-links a{white-space:nowrap;flex:0 0 auto}.vgb-cta{display:none!important}header a,footer a,nav a,p a,address a,a[href^="mailto"],a[href^="tel"]{min-height:44px;display:inline-flex;align-items:center}.vgb-mbar{display:flex!important}body{padding-bottom:76px}}
 @media (prefers-reduced-motion: reduce){.stars,h1{animation:none}}
 details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .plus{transform:rotate(45deg)}
 *{box-sizing:border-box}
