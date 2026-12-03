@@ -59,3 +59,7 @@ Le navigateur s'ouvre sur http://localhost:8000.
 3. Créer la fiche Google Business Profile (catégorie Hypnothérapeute, lien vers le site).
 4. Demander des avis Google aux patients après les séances.
 5. Mettre le lien du site sur Médoucine et les annuaires (mêmes nom, adresse et téléphone partout).
+
+## Crédits photos
+
+Photos d'illustration issues d'Unsplash (licence Unsplash, usage libre), affichées directement depuis Unsplash : Andrew Moca, tommao wang, Christopher Jolly, Tanja Cotoaga, Filipp Romanovski.
