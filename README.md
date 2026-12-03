@@ -62,4 +62,4 @@ Le navigateur s'ouvre sur http://localhost:8000.
 
 ## Crédits photos
 
-Portrait de Valérie (détouré) : photo personnelle. Aucune image de banque d'images.
+Portrait de Valérie et photo de son chien (détourés) : photos personnelles. Aucune image de banque d’images.
