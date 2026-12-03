@@ -62,5 +62,5 @@ Le navigateur s'ouvre sur http://localhost:8000.
 
 ## Crédits photos
 
-- Portrait de Valérie et photo de son chien : photos personnelles (détourées).
-- Illustrations Unsplash (licence Unsplash, usage libre), affichées directement depuis Unsplash : Joshua Woroniecki, Tetiana Shyshkina, Tanja Cotoaga, Tyler Clemmensen, Dario Brönnimann, Lucas George Wendt, Veerle Contant, Jessica Mangano, Kelli McClintock.
+- Portrait de Valérie (détouré) et photo de son chien : photos personnelles.
+- Illustrations Unsplash (licence Unsplash, usage libre), affichées directement depuis Unsplash : Joshua Woroniecki, Wolfgang Hasselmann, Tanja Cotoaga, Tyler Clemmensen, Dario Brönnimann, Lucas George Wendt, Veerle Contant, Jessica Mangano, Kelli McClintock.
