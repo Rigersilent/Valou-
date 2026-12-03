@@ -62,4 +62,5 @@ Le navigateur s'ouvre sur http://localhost:8000.
 
 ## Crédits photos
 
-Photos d'illustration issues d'Unsplash (licence Unsplash, usage libre), affichées directement depuis Unsplash : Andrew Moca, tommao wang, Christopher Jolly, Tanja Cotoaga, Filipp Romanovski.
+- Portrait de Valérie et photo de son chien : photos personnelles (détourées).
+- Illustrations Unsplash (licence Unsplash, usage libre), affichées directement depuis Unsplash : Joshua Woroniecki, Tetiana Shyshkina, Tanja Cotoaga, Tyler Clemmensen, Dario Brönnimann, Lucas George Wendt, Veerle Contant, Jessica Mangano, Kelli McClintock.
